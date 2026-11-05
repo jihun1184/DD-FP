@@ -124,12 +124,6 @@ docs/                  mapping, reproducibility, code availability, legacy notic
 SHA256SUMS.txt         SHA-256 of tracked release files (excluding this manifest itself)
 ```
 
-## 9. Relationship to earlier versions
-
-- `main` contains the CMPB source tree used for the evaluation (`cmpb/provenance/PATCH_8fdfe62_to_evaluated_tree.diff`) and the evaluation material. The earlier Pattern Recognition code is recoverable from the annotated tag `pr-2026-legacy` (commit `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`). The v1.0.0 release preserves the evaluated source and stored records unchanged; finalization changes documentation and citation metadata only.
-- **Sequential reference.** `cpu_fp.py` of `8fdfe62` decoded neighbour indices in an order that does not match the C-order layout of the array. On small random non-cubic 3-D volumes its output differed from the evaluated version and, in 12 of 30 cases, contained DWC violations; cubic and depth-1 (2-D) volumes were identical. Use the version in v1.0.0 or current `main`. See [`docs/CPU_FP_PROVENANCE.md`](docs/CPU_FP_PROVENANCE.md) for which reported results used which version.
-- Removed from the earlier README: an unconditional DWC guarantee, δ = 1 being uniquely optimal, a general R\* ≤ 2 bound for IBI, a ≈ 11× algorithmic speed-up, TSI as evidence of topological stability, and the earlier review status. The earlier parameter-sweep scripts (`scripts/analysis/`) were removed from this tree and remain in the Git history and under the tag. Remaining legacy wording in hash-locked or archival files is listed in [`docs/LEGACY_NOTICE.md`](docs/LEGACY_NOTICE.md).
-
-## 10. License and citation
+## 9. License and citation
 
 MIT, see [LICENSE](LICENSE). The datasets keep their own licences. Citation metadata: [`CITATION.cff`](CITATION.cff) (version 1.0.1, release date 2026-10-29; accompanying manuscript remains unpublished).
