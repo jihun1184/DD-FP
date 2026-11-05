@@ -8,8 +8,6 @@ Code accompanying the manuscript
 
 > **CMPB submission code: v1.0.1.** The CMPB code is included in public `main`. The formal software release is [`v1.0.1`](https://github.com/jihun1184/DD-FP/releases/tag/v1.0.1); its tag identifies the exact release commit. `v1.0.1` changes documentation and adds retained evidence records and their recomputation script; all source files are identical to `v1.0.0` (`SHA256SUMS.txt`). `v1.0.0` is unchanged. The earlier Pattern Recognition submission code is preserved under `pr-2026-legacy` at `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`. No software DOI has been issued or is claimed. The manuscript and its supplement take precedence over this file.
 
-> **AI-use documentation correction (2026-11-02).** Codex (OpenAI) was used for sentence and grammar correction and figure layout during manuscript preparation. Earlier statements about AI-assisted proof, code or experimental-protocol development were documentation errors, as confirmed by the authors. See the [dated correction](docs/AI_DECLARATION_CORRECTION_20261102.md). The `v1.0.1` release and evaluated software are unchanged.
-
 
 ## 1. Purpose and contribution
 
@@ -19,8 +17,6 @@ Digitally well-composed (DWC) interpolation removes the connectivity-convention 
 2. **Domain decomposition and boundary ownership** (DD-FP, K > 1): z-slabs, a one-voxel halo, window-local zero frames and an ascending-overwrite ownership rule.
 3. **A conditional DWC assembly theorem** (Theorem 3.1, proved in Supplement S-A).
 4. **A runtime–memory trade-off and a biomedical evaluation** (BraTS 2021, DRIVE, CREMI), including unfavourable findings.
-
-No clinical or downstream benefit is claimed.
 
 ## 2. The three operators
 
@@ -102,7 +98,6 @@ python cmpb/theorem_tests/r0_verify.py checker                # proof-step consi
 
 Per-experiment commands, inputs, stored records and the status of each figure and table are in
 [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md), [`docs/CODE_EXPERIMENT_MAPPING.md`](docs/CODE_EXPERIMENT_MAPPING.md) and [`docs/FIGURE_TABLE_REPRODUCIBILITY.md`](docs/FIGURE_TABLE_REPRODUCIBILITY.md).
-In short: **the DRIVE and CREMI-2D aggregates, the memory and timing tables and part of the figures can be recomputed from the small stored records in `cmpb/data/` (including the held-out slice reconstruction records, `python3 -I cmpb/manuscript_tools/recompute_reconstruction.py cmpb/data`); the GPU experiments need a CUDA machine and the datasets; several records (saved output arrays of the whole-grid verification, per-subject BraTS 3-D topology data, raw rows of the 77-crop Min/Max operator comparison) are not archived and the corresponding numbers cannot be recomputed from this repository.**
 
 ## 8. Repository layout
 
@@ -124,12 +119,6 @@ docs/                  mapping, reproducibility, code availability, legacy notic
 SHA256SUMS.txt         SHA-256 of tracked release files (excluding this manifest itself)
 ```
 
-## 9. Relationship to earlier versions
-
-- `main` contains the CMPB source tree used for the evaluation (`cmpb/provenance/PATCH_8fdfe62_to_evaluated_tree.diff`) and the evaluation material. The earlier Pattern Recognition code is recoverable from the annotated tag `pr-2026-legacy` (commit `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`). The v1.0.0 release preserves the evaluated source and stored records unchanged; finalization changes documentation and citation metadata only.
-- **Sequential reference.** `cpu_fp.py` of `8fdfe62` decoded neighbour indices in an order that does not match the C-order layout of the array. On small random non-cubic 3-D volumes its output differed from the evaluated version and, in 12 of 30 cases, contained DWC violations; cubic and depth-1 (2-D) volumes were identical. Use the version in v1.0.0 or current `main`. See [`docs/CPU_FP_PROVENANCE.md`](docs/CPU_FP_PROVENANCE.md) for which reported results used which version.
-- Removed from the earlier README: an unconditional DWC guarantee, δ = 1 being uniquely optimal, a general R\* ≤ 2 bound for IBI, a ≈ 11× algorithmic speed-up, TSI as evidence of topological stability, and the earlier review status. The earlier parameter-sweep scripts (`scripts/analysis/`) were removed from this tree and remain in the Git history and under the tag. Remaining legacy wording in hash-locked or archival files is listed in [`docs/LEGACY_NOTICE.md`](docs/LEGACY_NOTICE.md).
-
-## 10. License and citation
+## 9. License and citation
 
 MIT, see [LICENSE](LICENSE). The datasets keep their own licences. Citation metadata: [`CITATION.cff`](CITATION.cff) (version 1.0.1, release date 2026-10-29; accompanying manuscript remains unpublished).
