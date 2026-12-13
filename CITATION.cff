@@ -27,7 +27,7 @@ keywords:
   - biomedical image processing
 preferred-citation:
   type: unpublished
-  title: "DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Volumes"
+  title: "DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Image Data"
   authors:
     - family-names: Bae
       given-names: Jihun
@@ -39,4 +39,4 @@ preferred-citation:
       given-names: Hyeonjun
     - family-names: Hu
       given-names: Jinglu
-  notes: "Unpublished manuscript prepared for submission to Computer Methods and Programs in Biomedicine."
+  notes: "Unpublished manuscript under review at Array."

@@ -1,6 +1,6 @@
 # Code ↔ manuscript mapping
 
-Manuscript: *DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Volumes* (V9, Phase 3B final text). "Main" = main text, "S-x" = supplement section, "Fig./Tab." as in V9 (the current submission is renumbered; the experiment descriptions and file paths are the stable keys). Evidence identifiers V, E, S, F, G, M, O, C are those of the supplement provenance table (Table S-provenance).
+Manuscript: *DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Image Data* (V9, Phase 3B final text). "Main" = main text, "S-x" = supplement section, "Fig./Tab." as in V9 (the current submission is renumbered; the experiment descriptions and file paths are the stable keys). Evidence identifiers V, E, S, F, G, M, O, C are those of the supplement provenance table (Table S-provenance).
 
 **Confidence of a mapping**
 

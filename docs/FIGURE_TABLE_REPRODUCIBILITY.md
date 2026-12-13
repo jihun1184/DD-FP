@@ -1,6 +1,6 @@
 # Figures and tables of the manuscript: generator, input, stored record
 
-Manuscript V9 (Phase 3B final text). Stored records are in `cmpb/data/` (SHA-256 prefixes of 12 hexadecimal characters; full values in `SHA256SUMS.txt`). Scripts are in `cmpb/manuscript_tools/`.
+Manuscript: the revision under review at *Array*; float numbers below follow that revision. The checks marked RC were executed against the earlier V9 text (Phase 3B final) and were not repeated for the renumbering. Stored records are in `cmpb/data/` (SHA-256 prefixes of 12 hexadecimal characters; full values in `SHA256SUMS.txt`). Scripts are in `cmpb/manuscript_tools/`.
 
 **Status codes**
 
@@ -28,23 +28,24 @@ Requirements: `numpy`, `matplotlib` (CPU only).
 
 | Float | Generator | Stored input (SHA-256 prefix) | Status |
 |---|---|---|---|
-| Fig. 1, 2, 3, 4, 5; Fig. S1, S2, S3 (schematics) | TikZ in the manuscript source (`figsrc/`, not in this repository) | – | NG |
-| Fig. 6 (runtime) | `make_figs.py` | `timing_E6_vs_P6.json` `615a81e80c62`, `subject_table.csv` `7236343381a2`, `tierS_time_ratios_from_frozen_cli.csv` `98a9249791d6`, `rows.jsonl` `585dc6d77f4b` | RC |
-| Tab. 2 (memory), Tab. S memory (full) | `make_tables.py` → `mem_main_table.tex`, `mem_full_table.tex` | `p2_memory_recompute.json` `b70f73cfdf0c` (derived tables `p2_derived_tables.json` `e477f25c7042`) | RC (byte-identical `.tex`) |
-| Fig. S5 (memory) | `make_figs.py` → `fig_memory.pdf` | `p2_memory_recompute.json` | RC |
+| Fig. 1–6; Fig. S1 (schematics) | TikZ in the manuscript source (`figsrc/`, not in this repository) | – | NG |
+| Fig. 7 (runtime; composite layout not generated here) | `make_figs.py` | `timing_E6_vs_P6.json` `615a81e80c62`, `subject_table.csv` `7236343381a2`, `tierS_time_ratios_from_frozen_cli.csv` `98a9249791d6`, `rows.jsonl` `585dc6d77f4b` | RC |
+| Tab. 2, matched-thickness block; memory tables of S-E / S-L.3 | `make_tables.py` → `mem_main_table.tex`, `mem_full_table.tex` | `p2_memory_recompute.json` `b70f73cfdf0c` (derived tables `p2_derived_tables.json` `e477f25c7042`) | RC (byte-identical `.tex`) |
+| Fig. 8a–b (memory data; composite layout not generated here) | `make_figs.py` → `fig_memory.pdf` | `p2_memory_recompute.json` | RC |
 | Tab. S11 (time per volume) | `make_tables.py` → `g5_table.tex` | `subject_table.csv` | RC (byte-identical `.tex`) |
 | Tab. 3, Tab. S3, S7, S8, S10 (DWC scope, whole-grid and seam-layer records, differing cells) | – (values quoted from evaluation records of tiers V and F) | arrays and records not in this repository | NG; see `CODE_EXPERIMENT_MAPPING.md` |
-| Tab. 4, S-M (held-out slice reconstruction: BraTS 1,251; CREMI 9 ROIs) | `cmpb/manuscript_tools/recompute_reconstruction.py` | `cmpb/data/reconstruction/*.jsonl` | RC (21 checks pass on the stored per-unit metrics; the GPU run and pixel-level reconstruction were not repeated) |
+| Tab. 4, Tab. S18, S19 (held-out slice reconstruction: BraTS 1,251; CREMI 9 ROIs) | `cmpb/manuscript_tools/recompute_reconstruction.py` | `cmpb/data/reconstruction/*.jsonl` | RC (21 checks pass on the stored per-unit metrics; the GPU run and pixel-level reconstruction were not repeated) |
 | Tab. S12, S15 (Min/Max operator comparison, 77 crops) | – | record E1 (not in this repository) | NG |
 | Tab. S1, S6, S16 (proof steps, assumptions, contributions) | – | `cmpb/theorem_tests/results_*.json` and logs (Table S1) | NG (the tests themselves run: `python cmpb/theorem_tests/r0_verify.py checker`) |
-| Fig. 7 (DRIVE DWC mechanism) | `make_fig_dwc_mechanism.py` composes panels from `paper/figure_sources/` | `FIG4_DWC_MECHANISM_SUMMARY_FROZEN.json` `ab37cf6aa7b7`; panel sources not in this repository | GO |
-| Fig. 8 (qualitative) | `make_fig_qualitative.py` composes a stored figure; panels from `cmpb/evaluation/topology_part_b/qualitative/` | stored arrays/rasters (not in this repository); provenance `qualitative_cpu_fp_provenance.csv` `f33165fdeab3` | GO |
+| Fig. 10 (DRIVE DWC mechanism) | `make_fig_dwc_mechanism.py` composes panels from `paper/figure_sources/` | `FIG4_DWC_MECHANISM_SUMMARY_FROZEN.json` `ab37cf6aa7b7`; panel sources not in this repository | GO |
+| Fig. 11 (qualitative) | `make_fig_qualitative.py` composes a stored figure; panels from `cmpb/evaluation/topology_part_b/qualitative/` | stored arrays/rasters (not in this repository); provenance `qualitative_cpu_fp_provenance.csv` `f33165fdeab3` | GO |
 | Tab. S13, S14 (DRIVE) | `cmpb/provenance_R23/gen_drive_tables.py` (core and per-image table); `recompute_drive_cremi2d.py` (aggregates) | `exp_b1_corrected.csv` `b64e4afafac8` | RC: aggregates 19/19; table bodies identical to V9; see (b) |
-| Fig. S6 (DRIVE threshold stability) | not located | `exp_b1_corrected.csv` | NG |
-| Fig. S4 (IBI seam, geometric) | not located (geometric record) | – | NG |
-| Fig. S7 (frontier activity) | `make_fig_frontier_main.py` | `p4_exploratory/s2/*` | RC (numbers JSON identical) |
-| Fig. S8 (worklist control flow) | `make_fig_p4_s2.py` | `p4_exploratory/s2/*` | RC (numbers JSON identical) |
-| Fig. S9 (round time) | `make_fig_p4_exploratory.py` | `p4_exploratory/` (`_p_B5.npy` `4487bca9637b`, `_t_B5.npy` `49e521a8cae4`, `_p_B8c.npy` `27aaa1dd5b01`, `_t_B8c.npy` `a5b5cc6c9b8c`, `gpu_rounds_*.csv`) | RC (numbers identical) |
+| Fig. S3 (DRIVE threshold stability) | not located | `exp_b1_corrected.csv` | NG |
+| Fig. S2 (IBI seam, geometric) | not located (geometric record) | – | NG |
+| Fig. S4 (frontier activity) | `make_fig_frontier_main.py` | `p4_exploratory/s2/*` | RC (numbers JSON identical) |
+| Fig. S5 (worklist control flow) | `make_fig_p4_s2.py` | `p4_exploratory/s2/*` | RC (numbers JSON identical) |
+| Fig. S6 (round time) | `make_fig_p4_exploratory.py` | `p4_exploratory/` (`_p_B5.npy` `4487bca9637b`, `_t_B5.npy` `49e521a8cae4`, `_p_B8c.npy` `27aaa1dd5b01`, `_t_B8c.npy` `a5b5cc6c9b8c`, `gpu_rounds_*.csv`) | RC (numbers identical) |
+| Fig. 9 (paired held-out error) | not located | `cmpb/data/reconstruction/` | NG |
 | BraTS χ-flip numbers in the text (335/1,251) | `cmpb/evaluation/topology_part_b/chiflip/` | `brats_chiflip_k16_summary.json` `921202896ac0` (derived summary of the audited full-N run) | GO (summary stored; the run needs BraTS and a GPU) |
 
 ## 3. Notes

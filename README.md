@@ -4,9 +4,9 @@
 
 Code accompanying the manuscript
 
-> J. Bae, H. Lee, Y. Bae, H. Choe, J. Hu. *DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Volumes.* Unpublished manuscript prepared for submission to *Computer Methods and Programs in Biomedicine* (citation to be added after publication; see [`CITATION.cff`](CITATION.cff)).
+> J. Bae, H. Lee, Y. Bae, H. Choe, J. Hu. *DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Image Data.* Unpublished manuscript under review at *Array* (citation to be added after publication; see [`CITATION.cff`](CITATION.cff)).
 
-> **CMPB submission code: v1.0.1.** The CMPB code is included in public `main`. The formal software release is [`v1.0.1`](https://github.com/jihun1184/DD-FP/releases/tag/v1.0.1); its tag identifies the exact release commit. `v1.0.1` changes documentation and adds retained evidence records and their recomputation script; all source files are identical to `v1.0.0` (`SHA256SUMS.txt`). `v1.0.0` is unchanged. The earlier Pattern Recognition submission code is preserved under `pr-2026-legacy` at `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`. No software DOI has been issued or is claimed. The manuscript and its supplement take precedence over this file.
+> **Submission code: v1.0.1.** The submission code is included in public `main`. The formal software release is [`v1.0.1`](https://github.com/jihun1184/DD-FP/releases/tag/v1.0.1); its tag identifies the exact release commit. `v1.0.1` changes documentation and adds retained evidence records and their recomputation script; all source files are identical to `v1.0.0` (`SHA256SUMS.txt`). `v1.0.0` is unchanged. The earlier Pattern Recognition submission code is preserved under `pr-2026-legacy` at `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`. No software DOI has been issued or is claimed. The manuscript and its supplement take precedence over this file.
 
 
 ## 1. Purpose and contribution

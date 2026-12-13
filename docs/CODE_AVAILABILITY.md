@@ -15,4 +15,4 @@ BraTS 2021, DRIVE and CREMI are not redistributed. Saved whole-grid output array
 
 `docs/CODE_EXPERIMENT_MAPPING.md` records code-to-result confidence and unlocated producers. `docs/FIGURE_TABLE_REPRODUCIBILITY.md` gives per-figure/table status; `docs/REPRODUCIBILITY.md` gives commands and limits; `docs/CPU_FP_PROVENANCE.md` distinguishes sequential-reference versions. The repository alone does not fully reproduce every figure, table or GPU measurement.
 
-The earlier Pattern Recognition submission code is preserved at `pr-2026-legacy`, commit `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`. Citation metadata is in `CITATION.cff`; the accompanying CMPB manuscript remains unpublished. Scientific claim limits are in README §3 and RELEASE_NOTES.md.
+The earlier Pattern Recognition submission code is preserved at `pr-2026-legacy`, commit `8fdfe6233dfe53f996ed2f09e8810bca53d5323b`. Citation metadata is in `CITATION.cff`; the accompanying manuscript (under review at *Array*) remains unpublished. Scientific claim limits are in README §3 and RELEASE_NOTES.md.

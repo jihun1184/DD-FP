@@ -1,4 +1,4 @@
-# `cmpb/` — evaluation material of the CMPB manuscript
+# `cmpb/` — evaluation material of the manuscript (under review at *Array*)
 
 This directory holds the scripts used to produce and check the evidence of the manuscript, copied **verbatim** from the evaluation packages, together with the provenance of the source tree. Nothing here was re-implemented. Which script reproduces which theorem, experiment, table or figure is given, with a confidence label, in [`../docs/CODE_EXPERIMENT_MAPPING.md`](../docs/CODE_EXPERIMENT_MAPPING.md).
 
