@@ -1,11 +1,11 @@
-# Code availability — DD-FP v1.0.1
+# Code availability — DD-FP v1.0.2
 
 Public repository: https://github.com/jihun1184/DD-FP
 
-Formal release: https://github.com/jihun1184/DD-FP/releases/tag/v1.0.1
+Formal release: https://github.com/jihun1184/DD-FP/releases/tag/v1.0.2
 
-Version: 1.0.1 (source files identical to v1.0.0, 2026-10-28); release date: 2026-10-29; licence: MIT.
-The release tag identifies the exact commit; resolve it with `git rev-parse 'v1.0.1^{commit}'`. The full SHA is also recorded in the GitHub release body and the synchronized manuscript. A commit cannot contain its own commit hash, so this versioned document uses the immutable release tag. No DOI has been issued or is claimed.
+Version: 1.0.2 (documentation only). The evaluated source and records are identical to v1.0.1. Licence: MIT.
+The release tag identifies the exact commit; resolve it with `git rev-parse 'v1.0.2^{commit}'`. The GitHub release body and the manuscript identify the same commit. A commit cannot contain its own commit hash, so this versioned document uses the immutable release tag. No DOI has been issued or is claimed.
 
 The release contains the corrected sequential CPU FP reference; the frozen GPU-FP worklist kernel and wrappers; the z-slab direct-assembly driver and optional IBI; whole-grid DWC checkers; located runtime, memory, GPU-comparison and topology evaluation scripts; existing numerical proof-step tests; and scripts that recompute summaries from the included small stored records.
 

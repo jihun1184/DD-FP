@@ -15,10 +15,9 @@ authors:
     given-names: Jinglu
 repository-code: "https://github.com/jihun1184/DD-FP"
 license: MIT
-version: "1.0.1"
-date-released: 2026-10-29
-url: "https://github.com/jihun1184/DD-FP/releases/tag/v1.0.1"
-# Release tag: v1.0.1 (documentation and evidence-record release; source files identical to v1.0.0). No DOI has been issued.
+version: "1.0.2"
+url: "https://github.com/jihun1184/DD-FP/releases/tag/v1.0.2"
+# Documentation-only release. The evaluated source and retained records are identical to v1.0.1.
 keywords:
   - digital well-composedness
   - front propagation
@@ -27,7 +26,7 @@ keywords:
   - biomedical image processing
 preferred-citation:
   type: unpublished
-  title: "DD-FP: GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Image Data"
+  title: "GPU Front Propagation with Slab Domain Decomposition for Digitally Well-Composed Interpolation of Biomedical Image Data"
   authors:
     - family-names: Bae
       given-names: Jihun

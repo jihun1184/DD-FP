@@ -30,8 +30,9 @@ Requirements: `numpy`, `matplotlib` (CPU only).
 |---|---|---|---|
 | Fig. 1–6; Fig. S1 (schematics) | TikZ in the manuscript source (`figsrc/`, not in this repository) | – | NG |
 | Fig. 7 (runtime; composite layout not generated here) | `make_figs.py` | `timing_E6_vs_P6.json` `615a81e80c62`, `subject_table.csv` `7236343381a2`, `tierS_time_ratios_from_frozen_cli.csv` `98a9249791d6`, `rows.jsonl` `585dc6d77f4b` | RC |
-| Tab. 2, matched-thickness block; memory tables of S-E / S-L.3 | `make_tables.py` → `mem_main_table.tex`, `mem_full_table.tex` | `p2_memory_recompute.json` `b70f73cfdf0c` (derived tables `p2_derived_tables.json` `e477f25c7042`) | RC (byte-identical `.tex`) |
-| Fig. 8a–b (memory data; composite layout not generated here) | `make_figs.py` → `fig_memory.pdf` | `p2_memory_recompute.json` | RC |
+| Tab. 2 (matched thickness), Fig. 8a–b, S-E.1 and S-L.3 (allocator ratios) | `make_tables.py` → `mem_main_table.tex`, `mem_full_table.tex` | `p2_memory_recompute.json` `b70f73cfdf0c` (derived tables `p2_derived_tables.json` `e477f25c7042`) | RC for the archived component tables and plotted values, not the current composite |
+| Eq. (3), Fig. 8c, S-E.1 and S-L.3 (static allocation ledger) | Array allocation sites in the frozen source and the ledger in S-E.1 | 59 recorded live peaks reconciled retrospectively | Manuscript ledger and explanatory layout |
+| Fig. 8d, Tab. 2 (IBI-final ablation), S-N and Tab. S20 | Frozen memory probe under `cmpb/evaluation/memory_r8c/` | R8C/R8D worker records are outside this repository. S-N reports paired timing and allocator results | GO |
 | Tab. S11 (time per volume) | `make_tables.py` → `g5_table.tex` | `subject_table.csv` | RC (byte-identical `.tex`) |
 | Tab. 3, Tab. S3, S7, S8, S10 (DWC scope, whole-grid and seam-layer records, differing cells) | – (values quoted from evaluation records of tiers V and F) | arrays and records not in this repository | NG; see `CODE_EXPERIMENT_MAPPING.md` |
 | Tab. 4, Tab. S18, S19 (held-out slice reconstruction: BraTS 1,251; CREMI 9 ROIs) | `cmpb/manuscript_tools/recompute_reconstruction.py` | `cmpb/data/reconstruction/*.jsonl` | RC (21 checks pass on the stored per-unit metrics; the GPU run and pixel-level reconstruction were not repeated) |
@@ -41,7 +42,7 @@ Requirements: `numpy`, `matplotlib` (CPU only).
 | Fig. 11 (qualitative) | `make_fig_qualitative.py` composes a stored figure; panels from `cmpb/evaluation/topology_part_b/qualitative/` | stored arrays/rasters (not in this repository); provenance `qualitative_cpu_fp_provenance.csv` `f33165fdeab3` | GO |
 | Tab. S13, S14 (DRIVE) | `cmpb/provenance_R23/gen_drive_tables.py` (core and per-image table); `recompute_drive_cremi2d.py` (aggregates) | `exp_b1_corrected.csv` `b64e4afafac8` | RC: aggregates 19/19; table bodies identical to V9; see (b) |
 | Fig. S3 (DRIVE threshold stability) | not located | `exp_b1_corrected.csv` | NG |
-| Fig. S2 (IBI seam, geometric) | not located (geometric record) | – | NG |
+| Fig. 4c, §2.4 and S-D (Fig. S2, Algorithm D1) | not located (geometric record) | – | NG |
 | Fig. S4 (frontier activity) | `make_fig_frontier_main.py` | `p4_exploratory/s2/*` | RC (numbers JSON identical) |
 | Fig. S5 (worklist control flow) | `make_fig_p4_s2.py` | `p4_exploratory/s2/*` | RC (numbers JSON identical) |
 | Fig. S6 (round time) | `make_fig_p4_exploratory.py` | `p4_exploratory/` (`_p_B5.npy` `4487bca9637b`, `_t_B5.npy` `49e521a8cae4`, `_p_B8c.npy` `27aaa1dd5b01`, `_t_B8c.npy` `a5b5cc6c9b8c`, `gpu_rounds_*.csv`) | RC (numbers identical) |
